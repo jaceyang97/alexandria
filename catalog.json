@@ -1,5 +1,62 @@
 [
   {
+    "slug": "status-anxiety",
+    "title": "身份的焦虑",
+    "author": "阿兰·德波顿",
+    "edition": "Penguin 英文电子版",
+    "kind": "简体中文全译本",
+    "original": "Alain de Botton, Status Anxiety",
+    "description": "德波顿探讨人们为何在意自己的社会地位，以及如何看待由此产生的焦虑。",
+    "notes": [
+      "以 Penguin 英文电子版为底本，ISBN 9780141930244。"
+    ],
+    "sources": [],
+    "epub": "books/status-anxiety/status-anxiety.epub",
+    "cover": "books/status-anxiety/cover.jpg",
+    "sha256": "437fa9b8822b7465503dd84365767f6782482ebbd7fc2cef9eb252f133c41aab",
+    "cover_sha256": "df01652355a8a09d040db27dae3ec84e70f7c250772872b89577df32a4fb73f2",
+    "bytes": 21181740,
+    "toc": 24
+  },
+  {
+    "slug": "hallelujah-moments",
+    "title": "哈利路亚时刻：药物发现纪事",
+    "author": "尤金·H. 科德斯",
+    "edition": "Oxford University Press 2014 年首版",
+    "kind": "简体中文全译本",
+    "original": "Eugene H. Cordes, Hallelujah Moments: Tales of Drug Discovery",
+    "description": "通过具体案例回顾现代药物的发现过程。",
+    "notes": [
+      "以牛津大学出版社 2014 年首版为底本，电子版 ISBN 9780199337163。"
+    ],
+    "sources": [],
+    "epub": "books/hallelujah-moments/hallelujah-moments.epub",
+    "cover": "books/hallelujah-moments/cover.jpg",
+    "sha256": "92f6f88ccd66c58c40a50057c21486aafac3da996c1304734c3c0659ff991e03",
+    "cover_sha256": "b14795fe46a091796f4a546cbc28a993f9a620590087f02c0cb23bd0a745f132",
+    "bytes": 4982355,
+    "toc": 21
+  },
+  {
+    "slug": "bill-evans-how-my-heart-sings",
+    "title": "比尔·埃文斯：我心歌唱",
+    "author": "彼得·佩廷格",
+    "edition": "Yale University Press 1998 年版",
+    "kind": "简体中文全译本",
+    "original": "Peter Pettinger, Bill Evans: How My Heart Sings",
+    "description": "爵士钢琴家比尔·埃文斯的传记，结合生平、录音与演奏分析。",
+    "notes": [
+      "以耶鲁大学出版社 1998 年版为底本，ISBN 0-300-07193-0。"
+    ],
+    "sources": [],
+    "epub": "books/bill-evans-how-my-heart-sings/bill-evans-how-my-heart-sings.epub",
+    "cover": "books/bill-evans-how-my-heart-sings/cover.jpg",
+    "sha256": "0631c8eb83603c1f5840f32c35cb89a967c74376b663ae17e85b1eea1238d139",
+    "cover_sha256": "86811a36d09ebb57b5175f5378681473f5c3339b35fdf28ee794c6b87952e33b",
+    "bytes": 8900134,
+    "toc": 37
+  },
+  {
     "slug": "the-whale-and-the-reactor",
     "title": "鲸与反应堆：在高技术时代探寻限度",
     "author": "兰登·温纳",
