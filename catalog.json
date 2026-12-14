@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "the-whale-and-the-reactor",
+    "title": "鲸与反应堆：在高技术时代探寻限度",
+    "author": "兰登·温纳",
+    "edition": "2020 年第二版",
+    "kind": "简体中文全译本",
+    "original": "Langdon Winner, The Whale and the Reactor: A Search for Limits in an Age of High Technology",
+    "description": "一座桥的高度，能决定谁去得了海滩吗？温纳从公路、工厂、发电站和计算机谈起，追问技术选择怎样影响权力的分配，也回到家乡海岸上鲸与反应堆同时出现的那一刻。",
+    "notes": [
+      "以芝加哥大学出版社 2020 年第二版为底本，含两篇序言、致谢、三编十一章、后记、注释和索引。新增的第 11 章讨论数字公共领域中的自我与他人。",
+      "全书 1,545 段逐段对读，保留 222 条双向尾注、659 个索引条目和 234 个原书页标。索引中的页码对应英文原书。",
+      "封面采用黑底蓝黄字的中文排版，版次仍为第二版。"
+    ],
+    "sources": [
+      [
+        "芝加哥大学出版社书页",
+        "https://press.uchicago.edu/ucp/books/book/chicago/W/bo49911830.html"
+      ],
+      [
+        "英文版 DOI",
+        "https://doi.org/10.7208/chicago/9780226692685.001.0001"
+      ]
+    ],
+    "epub": "books/the-whale-and-the-reactor/the-whale-and-the-reactor.epub",
+    "cover": "books/the-whale-and-the-reactor/cover.png",
+    "sha256": "511c93d54ed0c2107794eec4ca8e61db1cc046578d6ca90b5a617bd4a5a62b80",
+    "cover_sha256": "c95915d6f44f20c24ea5043c677f552f9a051ba6825c202b72b31655ba77d801",
+    "bytes": 1093419,
+    "toc": 24
+  },
+  {
+    "slug": "the-art-of-doing-science-and-engineering",
+    "title": "科学与工程的艺术：学会学习",
+    "author": "理查德·W·汉明",
+    "edition": "Stripe Press 2020 年版",
+    "kind": "简体中文译本",
+    "original": "Richard W. Hamming, The Art of Doing Science and Engineering: Learning to Learn",
+    "description": "汉明从自己做研究时遇到的问题谈起，讲计算、编码、仿真和系统工程，也讲如何选择值得投入一生的问题。全书源于他在美国海军研究生院的讲座，以《你和你的研究》收束。",
+    "notes": [
+      "以 Stripe Press 2020 年版为底本，收录序言、前言、引言、30 章正文和索引。",
+      "逐页对照审校，适配 68 项图像、表格和公式。此处收录的 EPUB 与原公开版 v1.0.0 的成书逐字节一致。"
+    ],
+    "sources": [
+      [
+        "Stripe Press 书页",
+        "https://stripe.press/book/the-art-of-doing-science-and-engineering"
+      ],
+      [
+        "原单行版 v1.0.0",
+        "https://github.com/jaceyang97/alexandria/releases/tag/v1.0.0"
+      ]
+    ],
+    "epub": "books/the-art-of-doing-science-and-engineering/the-art-of-doing-science-and-engineering.epub",
+    "cover": "books/the-art-of-doing-science-and-engineering/cover.png",
+    "sha256": "722f7b95fab0b18208261f7ebcbbdc606d00b193745fd41be5c186fb027c1050",
+    "cover_sha256": "fe221b8ac975090fbe1de430ae2e5b0938d23d4436fcd6f90953cc8ccd40fe81",
+    "bytes": 15831044,
+    "toc": 34
+  },
+  {
+    "slug": "america-against-america",
+    "title": "美国反对美国",
+    "author": "王沪宁",
+    "edition": "1991 年初版",
+    "kind": "校订本",
+    "description": "王沪宁在美国访学期间走访城市、农场和大学，记录一个社会里同时存在的两面。从超市货架到地方选举，他追问哪些制度与文化习惯把人们联系在一起，又有哪些力量让人们彼此疏离。",
+    "notes": [
+      "本书为中文原著。以此前的电子转录本为基础，按上海文艺出版社 1991 年第一版第一次印刷的扫描页逐页校订。",
+      "复核了 407 页扫描图，校正序言与正文中的 63 处转录差异，同步更新目录与导航，采用高清封面。",
+      "本次归档将一处旧式段落右对齐属性改为 CSS 写法。书内文字、插图和 98 个目录项保持不变。"
+    ],
+    "sources": [
+      [
+        "原始转录项目",
+        "https://github.com/zealotCE/America-Against-America"
+      ],
+      [
+        "高清封面说明",
+        "https://github.com/zealotCE/America-Against-America/pull/57"
+      ],
+      [
+        "63 处校订记录",
+        "https://github.com/zealotCE/America-Against-America/pull/59"
+      ]
+    ],
+    "epub": "books/america-against-america/america-against-america.epub",
+    "cover": "books/america-against-america/cover.jpg",
+    "sha256": "21b46ed6bc7d37c49c0bb4f4b978fc4852d0567d4521c73717c24096f61d451f",
+    "cover_sha256": "16c74fbaeb895a4f818286f4cbee46f54204b2747fd7eb7f194a0bc8600fcb94",
+    "bytes": 901226,
+    "toc": 98
+  }
+]

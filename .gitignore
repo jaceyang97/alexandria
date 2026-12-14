@@ -1,0 +1,18 @@
+# Public shelf only. Keep working material outside this clone.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/catalog.json
+!/SHA256SUMS
+!/assets/
+/assets/*
+!/assets/cover.png
+!/books/
+/books/*
+!/books/*/
+/books/*/*
+!/books/*/README.md
+!/books/*/cover.png
+!/books/*/cover.jpg
+!/books/*/*.epub

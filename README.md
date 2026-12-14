@@ -1,26 +1,37 @@
-<h1 align="center">科学与工程的艺术</h1>
+<h1 align="center">alexandria</h1>
 
-<p align="center"><strong>学会学习</strong> · 理查德·W·汉明著</p>
+<p align="center">中文译本与校订本</p>
 
-<p align="center">
-  <a href="https://github.com/jaceyang97/the-art-of-doing-science-and-engineering-zh/releases/download/v1.0.0/The-Art-of-Doing-Science-and-Engineering-zh-Hans.epub"><strong>下载简体中文 EPUB</strong></a>
-  · <a href="https://github.com/jaceyang97/the-art-of-doing-science-and-engineering-zh/releases/download/v1.0.0/Hamming-Original-Materials.zip">英文原始资料</a>
-  · <a href="https://github.com/jaceyang97/the-art-of-doing-science-and-engineering-zh/releases/download/v1.0.0/Hamming-ZH-Editing-Sources.zip">中文制作源文件</a>
-</p>
+<p align="center">项目名取自《万智牌》中的 <a href="https://gatherer.wizards.com/AN/en-us/0/library-of-alexandria"><em>Library of Alexandria</em></a>。</p>
 
-<p align="center">
-  <img src="assets/cover.png" alt="《科学与工程的艺术：学会学习》简体中文版封面" width="238">
-</p>
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="books/the-whale-and-the-reactor/"><img src="books/the-whale-and-the-reactor/cover.png" height="224" alt="《鲸与反应堆》封面"></a><br>
+<a href="books/the-whale-and-the-reactor/"><strong>鲸与反应堆</strong></a><br>
+兰登·温纳<br>
+<sub>2020 年第二版 · 简体中文全译本</sub><br><br>
+<a href="https://raw.githubusercontent.com/jaceyang97/alexandria/main/books/the-whale-and-the-reactor/the-whale-and-the-reactor.epub">下载 EPUB</a> · <a href="books/the-whale-and-the-reactor/">版本说明</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="books/the-art-of-doing-science-and-engineering/"><img src="books/the-art-of-doing-science-and-engineering/cover.png" height="224" alt="《科学与工程的艺术》封面"></a><br>
+<a href="books/the-art-of-doing-science-and-engineering/"><strong>科学与工程的艺术</strong></a><br>
+理查德·W·汉明<br>
+<sub>Stripe Press 2020 年版 · 简体中文译本</sub><br><br>
+<a href="https://raw.githubusercontent.com/jaceyang97/alexandria/main/books/the-art-of-doing-science-and-engineering/the-art-of-doing-science-and-engineering.epub">下载 EPUB</a> · <a href="books/the-art-of-doing-science-and-engineering/">版本说明</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="books/america-against-america/"><img src="books/america-against-america/cover.jpg" height="224" alt="《美国反对美国》封面"></a><br>
+<a href="books/america-against-america/"><strong>美国反对美国</strong></a><br>
+王沪宁<br>
+<sub>1991 年初版 · 校订本</sub><br><br>
+<a href="https://raw.githubusercontent.com/jaceyang97/alexandria/main/books/america-against-america/america-against-america.epub">下载 EPUB</a> · <a href="books/america-against-america/">版本说明</a>
+</td>
+</tr>
+</table>
 
-## 关于这本书
+选择封面查看底本和制作说明。点击「下载 EPUB」可直接保存电子书。在 iPhone 上，从「文件」打开后选择「拷贝到图书」。
 
-本书由理查德·汉明在演讲《你和你的研究》的基础上扩展而成，源于他在美国海军研究生院的讲座。他结合自身科学与工程经验，围绕计算、编码理论、仿真和系统工程等主题，探讨如何培养能够促成原创且重要工作的思维方式。
+本书架收录 AI 辅助翻译或校订的电子书。原作、插图和封面的权利归各自权利人所有。
 
-译本以 Stripe Press 2020 年版为底本。全书逐页审校，适配了 68 项图像、表格和公式。定稿通过 Astra 终审和 EPUBCheck。 [Stripe Press 书页](https://press.stripe.com/the-art-of-doing-science-and-engineering)
-
-## 原始文件与素材
-
-| 下载 | 内容 |
-| --- | --- |
-| [英文原始资料](https://github.com/jaceyang97/the-art-of-doing-science-and-engineering-zh/releases/download/v1.0.0/Hamming-Original-Materials.zip) | Stripe Press 英文 EPUB 及解包文件、原始插图和字体、早期英文版 PDF、NPS 章节与课件、逐讲录像链接 |
-| [中文制作源文件](https://github.com/jaceyang97/the-art-of-doing-science-and-engineering-zh/releases/download/v1.0.0/Hamming-ZH-Editing-Sources.zip) | 可编辑的逐页译稿、审校与版本对照、中文配图、表格、公式和 EPUB 装订脚本 |
+[书目数据](catalog.json) · [文件校验值](SHA256SUMS)
