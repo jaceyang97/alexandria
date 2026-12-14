@@ -1,5 +1,81 @@
 [
   {
+    "slug": "a-confederacy-of-dunces",
+    "title": "笨蛋联盟",
+    "author": "约翰·肯尼迪·图尔",
+    "edition": "Penguin 2016 年版对应的英文电子版",
+    "kind": "简体中文全译本",
+    "original": "John Kennedy Toole, A Confederacy of Dunces",
+    "description": "在 20 世纪 60 年代初的新奥尔良，一场发生在百货公司门口的误会，让伊格内修斯·雷利的求职经历牵动了法国区和裤厂的各路人物。",
+    "notes": [
+      "英文电子版 ISBN 9780141991436。收录沃克·珀西前言及小说全 14 章，保留 346 个原书页标。"
+    ],
+    "sources": [
+      [
+        "Penguin 英文电子版",
+        "https://www.penguin.co.uk/books/57049/a-confederacy-of-dunces-by-toole-john-kennedy/9780141991436"
+      ],
+      [
+        "新奥尔良历史收藏馆",
+        "https://hnoc.org/research-collections/collection-highlights/confederacy-dunces"
+      ]
+    ],
+    "epub": "books/a-confederacy-of-dunces/a-confederacy-of-dunces.epub",
+    "cover": "books/a-confederacy-of-dunces/cover.jpg",
+    "sha256": "408f3db779797a03f0a37d6a5a8b274a0ae5a66a6244e541c0337c63e29675ca",
+    "cover_sha256": "267c3e42c63e6fbd70a35cb160fccad3bd2b61897ace038d68038c242aedb298",
+    "bytes": 1192951,
+    "toc": 20
+  },
+  {
+    "slug": "the-philosopher-in-the-valley",
+    "title": "硅谷哲学家：亚历克斯·卡普、Palantir 与监控国家的崛起",
+    "author": "迈克尔·斯坦伯格",
+    "edition": "Avid Reader Press 2025 年美国首版",
+    "kind": "简体中文全译本",
+    "original": "Michael Steinberger, The Philosopher in the Valley: Alex Karp, Palantir, and the Rise of the Surveillance State",
+    "description": "从亚历克斯·卡普的成长和求学经历写起，追踪 Palantir 的创业历程，以及它与政府机构的合作。",
+    "notes": [
+      "英文电子版 ISBN 9781668012970。收录序章、11 章、结语及致谢，保留 304 个原书页码入口。"
+    ],
+    "sources": [
+      [
+        "Simon & Schuster 英文电子版",
+        "https://www.simonandschuster.com/books/The-Philosopher-in-the-Valley/Michael-Steinberger/9781668012970"
+      ]
+    ],
+    "epub": "books/the-philosopher-in-the-valley/the-philosopher-in-the-valley.epub",
+    "cover": "books/the-philosopher-in-the-valley/cover.jpg",
+    "sha256": "6c875c472dd34614f1895f78960549586a6dd6bc9cf705cc537efe6a6eaf9802",
+    "cover_sha256": "fc78ddbd74f956ed71fc658605fed451554771e4d4530e4771a7fe778dc59a56",
+    "bytes": 2197406,
+    "toc": 19
+  },
+  {
+    "slug": "the-infinity-machine",
+    "title": "无限机器：德米斯·哈萨比斯、DeepMind 与超级智能之路",
+    "author": "塞巴斯蒂安·马拉比",
+    "edition": "Penguin Press 2026 年美国首版",
+    "kind": "简体中文全译本",
+    "original": "Sebastian Mallaby, The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence",
+    "description": "马拉比从哈萨比斯的国际象棋和游戏开发经历写起，讲述 DeepMind 的创办，以及 AlphaGo、AlphaFold 背后的研究历程。",
+    "notes": [
+      "英文电子版 ISBN 9780593831854。保留 639 个正文尾注引用及 480 个原书页码入口。"
+    ],
+    "sources": [
+      [
+        "Penguin Press 英文电子版",
+        "https://penguinrandomhousehighereducation.com/book/?isbn=9780593831854"
+      ]
+    ],
+    "epub": "books/the-infinity-machine/the-infinity-machine.epub",
+    "cover": "books/the-infinity-machine/cover.jpg",
+    "sha256": "164cf46c048c2b8ce7fb24e03ba29abe723229f57f40bca248bee184a7089090",
+    "cover_sha256": "44b3578014b117d5d4b1d6bffb9605df6b0c01bac332811621d325434ae581c7",
+    "bytes": 1982638,
+    "toc": 33
+  },
+  {
     "slug": "status-anxiety",
     "title": "身份的焦虑",
     "author": "阿兰·德波顿",

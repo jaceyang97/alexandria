@@ -1,5 +1,20 @@
 <table>
   <tr>
+    <td width="250" align="center"><a href="books/a-confederacy-of-dunces/README.md"><img src="books/a-confederacy-of-dunces/cover.jpg" height="224" alt="《笨蛋联盟》封面"></a></td>
+    <td width="250" align="center"><a href="books/the-philosopher-in-the-valley/README.md"><img src="books/the-philosopher-in-the-valley/cover.jpg" height="224" alt="《硅谷哲学家》封面"></a></td>
+    <td width="250" align="center"><a href="books/the-infinity-machine/README.md"><img src="books/the-infinity-machine/cover.jpg" height="224" alt="《无限机器》封面"></a></td>
+  </tr>
+  <tr>
+    <td width="250" align="center"><strong>笨蛋联盟</strong><br><sub>约翰·肯尼迪·图尔</sub></td>
+    <td width="250" align="center"><strong>硅谷哲学家</strong><br><sub>迈克尔·斯坦伯格</sub></td>
+    <td width="250" align="center"><strong>无限机器</strong><br><sub>塞巴斯蒂安·马拉比</sub></td>
+  </tr>
+  <tr>
+    <td width="250" align="center"><a href="https://raw.githubusercontent.com/jaceyang97/alexandria/main/books/a-confederacy-of-dunces/a-confederacy-of-dunces.epub">下载 EPUB</a> · <a href="books/a-confederacy-of-dunces/README.md">版本说明</a></td>
+    <td width="250" align="center"><a href="https://raw.githubusercontent.com/jaceyang97/alexandria/main/books/the-philosopher-in-the-valley/the-philosopher-in-the-valley.epub">下载 EPUB</a> · <a href="books/the-philosopher-in-the-valley/README.md">版本说明</a></td>
+    <td width="250" align="center"><a href="https://raw.githubusercontent.com/jaceyang97/alexandria/main/books/the-infinity-machine/the-infinity-machine.epub">下载 EPUB</a> · <a href="books/the-infinity-machine/README.md">版本说明</a></td>
+  </tr>
+  <tr>
     <td width="250" align="center"><a href="books/status-anxiety/README.md"><img src="books/status-anxiety/cover.jpg" height="224" alt="《身份的焦虑》封面"></a></td>
     <td width="250" align="center"><a href="books/hallelujah-moments/README.md"><img src="books/hallelujah-moments/cover.jpg" height="224" alt="《哈利路亚时刻》封面"></a></td>
     <td width="250" align="center"><a href="books/bill-evans-how-my-heart-sings/README.md"><img src="books/bill-evans-how-my-heart-sings/cover.jpg" height="224" alt="《比尔·埃文斯》封面"></a></td>
